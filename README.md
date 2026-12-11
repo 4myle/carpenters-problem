@@ -1,5 +1,5 @@
 # Carpenter's Problem
-Genetic Algorithm (GA) for solving the Carpenter's problem. See description and example in screeshot below but basically approximates optimal solution to equation system below with GA instead of linear programming.
+Genetic Algorithm (GA) for solving the Carpenter's problem. See description and example in screenshot below but basically approximates optimal solution to equation system below with GA instead of linear programming.
 ```
 Maximize f(x, y) = 180x + 200y with constraints:
 5x + 4y < 80
