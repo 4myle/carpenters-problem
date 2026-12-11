@@ -1,0 +1,38 @@
+[package]
+name = "carpenters-problem"
+version = "0.1.1"
+edition = "2021"
+
+[dependencies]
+# eframe      = { version = "0.36.2", features = ["glow", "persistence"], default-features = false }
+eframe      = { version = "0.38.0", features = ["glow", "persistence"], default-features = false }
+egui_plot   = { version = "0.39.0", features = ["default"] }
+rand        = { version = "0.10.5", features = ["thread_rng"] }
+serde       = { version = "1.0.230" }
+
+[profile.dev]
+debug = 2
+opt-level = 0
+# split-debuginfo = "unpacked"
+
+[profile.dev.package."*"]
+debug = 1
+opt-level = 3
+
+[profile.release]
+debug = 0
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = "deny"
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
